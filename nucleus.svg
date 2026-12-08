@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="70 70 260 260" role="img" aria-label="An atomic nucleus: a tight cluster of protons and neutrons, with no electrons">
+  <defs>
+    <radialGradient id="p" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#A9C2FF"/><stop offset=".45" stop-color="#4773F6"/><stop offset="1" stop-color="#2A4BB8"/></radialGradient>
+    <radialGradient id="n" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#F2F3F5"/><stop offset=".45" stop-color="#B1B2B5"/><stop offset="1" stop-color="#7C7E83"/></radialGradient>
+    <radialGradient id="glow" r="50%"><stop offset="0" stop-color="#5695DC" stop-opacity=".45"/><stop offset="1" stop-color="#5695DC" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="200" cy="200" r="128" fill="url(#glow)"/>
+  <circle cx="200.0" cy="146.0" r="36" fill="url(#p)" stroke="#1B1B1B" stroke-opacity=".45" stroke-width="2"/>
+  <path d="M187.0 146.0h26M200.0 133.0v26" stroke="#1B1B1B" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="246.8" cy="173.0" r="36" fill="url(#n)" stroke="#1B1B1B" stroke-opacity=".45" stroke-width="2"/>
+  <circle cx="246.8" cy="227.0" r="36" fill="url(#p)" stroke="#1B1B1B" stroke-opacity=".45" stroke-width="2"/>
+  <path d="M233.8 227.0h26M246.8 214.0v26" stroke="#1B1B1B" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="200.0" cy="254.0" r="36" fill="url(#n)" stroke="#1B1B1B" stroke-opacity=".45" stroke-width="2"/>
+  <circle cx="153.2" cy="227.0" r="36" fill="url(#p)" stroke="#1B1B1B" stroke-opacity=".45" stroke-width="2"/>
+  <path d="M140.2 227.0h26M153.2 214.0v26" stroke="#1B1B1B" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="153.2" cy="173.0" r="36" fill="url(#n)" stroke="#1B1B1B" stroke-opacity=".45" stroke-width="2"/>
+  <circle cx="200.0" cy="200.0" r="36" fill="url(#n)" stroke="#1B1B1B" stroke-opacity=".45" stroke-width="2"/>
+  <circle cx="226.0" cy="178.0" r="36" fill="url(#p)" stroke="#1B1B1B" stroke-opacity=".45" stroke-width="2"/>
+  <path d="M213.0 178.0h26M226.0 165.0v26" stroke="#1B1B1B" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="172.0" cy="186.0" r="36" fill="url(#n)" stroke="#1B1B1B" stroke-opacity=".45" stroke-width="2"/>
+  <circle cx="204.0" cy="230.0" r="36" fill="url(#p)" stroke="#1B1B1B" stroke-opacity=".45" stroke-width="2"/>
+  <path d="M191.0 230.0h26M204.0 217.0v26" stroke="#1B1B1B" stroke-width="6" stroke-linecap="round"/>
+</svg>

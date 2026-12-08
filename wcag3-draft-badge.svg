@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="124" viewBox="0 0 352 124" role="img" aria-label="Illustrative badge: W3C WAI, WCAG 3.0, Working Draft. Not an official W3C logo.">
+  <defs>
+    <clipPath id="b"><rect x="2" y="2" width="348" height="120" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#b)">
+    <rect x="0" y="0" width="352" height="124" fill="#FEFEFE"/>
+    <rect x="132" y="0" width="220" height="124" fill="#005A9C"/>
+    <rect x="132" y="90" width="220" height="34" fill="#F6D98B"/>
+  </g>
+  <rect x="2" y="2" width="348" height="120" rx="12" fill="none" stroke="#005A9C" stroke-width="4"/>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="67" y="66" font-size="46" font-weight="700" fill="#005A9C" letter-spacing="-1">W3C</text>
+    <text x="67" y="98" font-size="20" font-weight="700" fill="#333333" letter-spacing="3">WAI</text>
+    <text x="242" y="64" font-size="38" font-weight="700" fill="#FEFEFE">WCAG 3.0</text>
+    <text x="242" y="113" font-size="16" font-weight="700" fill="#1B1B1B" letter-spacing="2.5">WORKING DRAFT</text>
+  </g>
+</svg>

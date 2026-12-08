@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="420" viewBox="0 0 400 420" role="img" aria-label="Timeline from 2026 to 2028. Compliance deadlines shift one year later, while the WCAG 2.1 AA target stays the same.">
+<g transform="translate(64 70)"><circle r="44" fill="none" stroke="#32c1fa" stroke-width="8"/><circle r="26" fill="none" stroke="#32c1fa" stroke-width="8"/><circle r="9" fill="#32c1fa"/></g>
+<text x="126" y="62" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#FEFEFE">WCAG 2.1 AA</text><text x="126" y="92" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" fill="#C9D6EA">Target unchanged</text>
+<line x1="64" y1="132" x2="372" y2="132" stroke="#32c1fa" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+<line x1="24" y1="330" x2="378" y2="330" stroke="#C9D6EA" stroke-width="5" stroke-linecap="round"/>
+<circle cx="60" cy="330" r="9" fill="#FEFEFE"/><text x="60" y="370" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#FEFEFE" text-anchor="middle">2026</text>
+<circle cx="190" cy="330" r="9" fill="#FEFEFE"/><text x="190" y="370" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#FEFEFE" text-anchor="middle">2027</text>
+<circle cx="320" cy="330" r="9" fill="#FEFEFE"/><text x="320" y="370" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#FEFEFE" text-anchor="middle">2028</text>
+<line x1="55" y1="320" x2="55" y2="234" stroke="#C9D6EA" stroke-width="4" stroke-dasharray="7 6"/>
+<path d="M55 234h-44l12 16-12 16h44z" fill="none" stroke="#C9D6EA" stroke-width="3" stroke-dasharray="6 5"/>
+<line x1="185" y1="320" x2="185" y2="234" stroke="#C9D6EA" stroke-width="4" stroke-dasharray="7 6"/>
+<path d="M185 234h-44l12 16-12 16h44z" fill="none" stroke="#C9D6EA" stroke-width="3" stroke-dasharray="6 5"/>
+<line x1="195" y1="320" x2="195" y2="234" stroke="#FEFEFE" stroke-width="4"/>
+<path d="M195 234h72l-14 18 14 18h-72z" fill="#F6D98B"/><text x="203" y="259" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1B1B1B">Large</text>
+<line x1="325" y1="320" x2="325" y2="234" stroke="#FEFEFE" stroke-width="4"/>
+<path d="M325 234h72l-14 18 14 18h-72z" fill="#F6D98B"/><text x="333" y="259" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1B1B1B">Small</text>
+<path d="M64 220q61 -44 114 -6" fill="none" stroke="#32c1fa" stroke-width="4" stroke-linecap="round"/><path d="M168 204l16 10-17 9z" fill="#32c1fa"/>
+<path d="M194 220q61 -44 114 -6" fill="none" stroke="#32c1fa" stroke-width="4" stroke-linecap="round"/><path d="M298 204l16 10-17 9z" fill="#32c1fa"/>
+<text x="200" y="408" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" fill="#C9D6EA" text-anchor="middle">Deadlines moved one year later</text></svg>
